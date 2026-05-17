@@ -35,8 +35,3 @@ Files
 - `chip8.py`: emulator core
 - `main.py`: pygame frontend and runner
 - `requirements.txt`: dependencies
-
-Notes
------
-
-This is a minimal but functional CHIP-8 implementation. If you'd like features (save states, debugger, higher accuracy timers), tell me which next.
